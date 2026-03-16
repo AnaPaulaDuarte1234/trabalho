@@ -1,0 +1,90 @@
+.hero h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+}
+
+.heroContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.heroText {
+  flex: 1;
+}
+
+.figure {
+  max-width: 600px;
+  flex-shrink: 0;
+}
+
+.figureImg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.faixaInferior {
+  height: 50px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .heroContent {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .figure {
+    max-width: 100%;
+  }
+}
+
+.petCard {
+  display: flex;
+  gap: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  max-width: 700px;
+  margin-top: 30px;
+  align-items: center;
+}
+
+.petImage {
+  width: 180px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.petInfo {
+  flex: 1;
+}
+
+.petInfo h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.rescueText {
+  margin-top: 10px;
+  color: gray;
+}
+
+.adoptButton {
+  margin-top: 15px;
+  padding: 10px;
+  width: 200px;
+  background-color: #b596b8;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
